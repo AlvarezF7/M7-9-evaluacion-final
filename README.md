@@ -16,7 +16,7 @@ Permite **listar, agregar y eliminar países** mediante un backend en Node.js co
 - Dotenv 
 
 ## Estructura Proyecto
-![Texto alternativo](ruta/a/tu/imagen.png)
+![Texto alternativo](https://github.com/AlvarezF7/M7-9-evaluacion-final/blob/main/public/img/estructura_proyecto.png)
 
 ## Funcionalidades
 - Permite al usuario elegir la cantidad de registros a mostrar (5, 10 o 20) al cargar la lista de países.   El backend devuelve ese bloque de datos usando un cursor para optimizar la consulta. 
@@ -46,7 +46,7 @@ Permite **listar, agregar y eliminar países** mediante un backend en Node.js co
 
 
 ## Notas
-
+- Este proyecto tambien pertenece a la base da datos **finanzas_m7** al ser un proyecto academico se utilizo la misma base para todas las tablas del modulo por temas de practicidad.
 
 
 
