@@ -1,0 +1,97 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+h1{color:#cce6d5;}
+/* Header y Footer */
+header {
+  text-align: center;
+  background-color: #0d8d2f;
+  color: #cce6d5;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+footer {
+  margin-top:0;
+  font-style: italic;
+  text-align: center;
+  background-color: #0d8d2f;
+  color: #cce6d5;
+  padding: 15px;
+  
+}
+
+
+/* Contenedor principal */
+#container {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  padding: 20px;
+  background-color: #e6f2ea; 
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(56, 163, 53, 0.678);
+}
+
+/* Secciones */
+section {
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: #f0f9f2; 
+  border-radius: 8px;
+  border: 1px solid #cce6d5;
+}
+
+/* Titulos */
+h2 {
+  margin-bottom: 10px;
+  color: #2f6f4f;
+}
+
+/* Inputs y select */
+input, select {
+  display: block;
+  margin: 8px 0;
+  padding: 8px;
+  color:#0d8d2f;
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #a3d9b1;
+}
+
+/* Botones */
+button {
+  padding: 10px 15px;
+  background-color: #66c299;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #4da57f;
+}
+
+/* Lista de resultados */
+#resultado div {
+  padding: 8px;
+  background-color: #d7f0dc;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+#resultado hr {
+  border: 0;
+  border-top: 1px solid #a3d9b1;
+  margin: 10px 0;
+}
+
+   
